@@ -30,7 +30,6 @@ public class CornerStoreApp : WebApplicationFactory<Program>
                 var context = scope.ServiceProvider.GetRequiredService<CornerStoreDbContext>();
                 // reset database with testing data
                 context.Database.EnsureDeleted();
-                context.Database.EnsureCreated();
                 context.Cashiers.RemoveRange(context.Cashiers);
                 context.Categories.RemoveRange(context.Categories);
                 context.Products.RemoveRange(context.Products);
